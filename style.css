@@ -2730,9 +2730,10 @@ button:focus-visible {
     }
 }
 
-/* Prévia completa do site dentro do cartão de projeto. */
+/* Enquadra o retrato no cartão do projeto. */
 .project-thumb-site {
-    object-fit: contain;
+    object-fit: cover;
+    object-position: center 32%;
     background: #111;
 }
 
