@@ -28,6 +28,8 @@ const translations = {
         // Experience Section
         experience: {
             title: "Experiência Profissional",
+            medradius: {"title":"MEDRADIUS — Estagiário de TI | Suporte Técnico e Infraestrutura","period":"Nov 2026 - Atual","location":"Maceió, AL · Presencial","description":"Suporte técnico e infraestrutura de TI, auxiliando usuários e mantendo equipamentos e sistemas disponíveis.","responsibilities":["Atendimento aos usuários e acompanhamento de chamados técnicos.","Instalação e manutenção de computadores, softwares, periféricos e redes.","Apoio à gestão de acessos, documentação, segurança da informação e melhoria de processos."]},
+            hospital: {"title":"Hospital Vida — Estagiário de TI | Suporte Técnico e Infraestrutura","period":"Jun 2026 - Nov 2026","location":"Maceió, AL · Presencial","description":"Suporte aos setores internos e manutenção da disponibilidade dos equipamentos e da rede do hospital.","responsibilities":["Registro, acompanhamento e resolução de chamados técnicos.","Manutenção preventiva e corretiva de computadores, notebooks e impressoras.","Suporte à rede, incluindo cabeamento, configuração e diagnóstico de conectividade."]},
             fundepes: {
                 title: "FUNDEPES — Desenvolvedor Front-end",
                 period: "Nov 2025 - Jan 2026",
@@ -79,6 +81,7 @@ const translations = {
         // Projects Section
         projects: {
             title: "Meus Projetos",
+            filipe: {"title":"Filipe Dantas Nutri","description":"Site desenvolvido para o nutricionista Filipe Dantas, apresentando seu trabalho e facilitando o contato com pacientes."},
             adminflow: {
                 title: "AdminFlow Dashboard",
                 description: "Dashboard administrativo completo em React + TypeScript com sistema de autenticação, controle de acesso baseado em roles, CRUD completo para usuários e tarefas, internacionalização (pt-BR, en, es) e interface totalmente responsiva.",
@@ -180,6 +183,8 @@ const translations = {
         // Experience Section
         experience: {
             title: "Professional Experience",
+            medradius: {"title":"MEDRADIUS — IT Intern | Technical Support and Infrastructure","period":"Nov 2026 - Present","location":"Maceió, AL · On-site","description":"Technical support and IT infrastructure, assisting users and maintaining equipment and system availability.","responsibilities":["User support and technical ticket follow-up.","Installation and maintenance of computers, software, peripherals and networks.","Support for access management, documentation, information security and process improvements."]},
+            hospital: {"title":"Hospital Vida — IT Intern | Technical Support and Infrastructure","period":"Jun 2026 - Nov 2026","location":"Maceió, AL · On-site","description":"Support for internal departments and maintenance of hospital equipment and network availability.","responsibilities":["Logging, tracking and resolving technical tickets.","Preventive and corrective maintenance of computers, laptops and printers.","Network support, including cabling, configuration and connectivity troubleshooting."]},
             fundepes: {
                 title: "FUNDEPES — Front-end Developer",
                 period: "Nov 2025 - Jan 2026",
@@ -231,6 +236,7 @@ const translations = {
         // Projects Section
         projects: {
             title: "My Projects",
+            filipe: {"title":"Filipe Dantas Nutri","description":"Website developed for nutritionist Filipe Dantas, presenting his work and helping patients get in touch."},
             adminflow: {
                 title: "AdminFlow Dashboard",
                 description: "Complete administrative dashboard in React + TypeScript with authentication system, role-based access control, full CRUD for users and tasks, internationalization (pt-BR, en, es) and fully responsive interface.",
