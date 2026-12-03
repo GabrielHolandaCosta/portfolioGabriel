@@ -2735,3 +2735,25 @@ button:focus-visible {
     object-fit: contain;
     background: #111;
 }
+
+/* Mantém a frase de contato legível em todos os tamanhos de tela. */
+.contact-phrases {
+    width: 45%;
+}
+.contact-phrases h2 {
+    color: #a3a3a3;
+    font-size: clamp(2.5rem, 4.5vw, 5rem);
+    letter-spacing: 0.04em;
+    overflow-wrap: break-word;
+}
+.contact-section.active .contact-phrases h2 {
+    opacity: 1;
+}
+@media (max-width: 1200px) {
+    .contact-phrases {
+        width: 100%;
+    }
+    .contact-phrases h2 {
+        font-size: clamp(2rem, 6vw, 3.5rem);
+    }
+}
