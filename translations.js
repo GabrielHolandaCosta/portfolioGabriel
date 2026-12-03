@@ -63,7 +63,7 @@ const translations = {
         // Projects Section
         projects: {
             title: "Meus Projetos",
-            filipe: {"title":"Filipe Dantas Nutri","description":"Site desenvolvido para o nutricionista Filipe Dantas, apresentando seu trabalho e facilitando o contato com pacientes."},
+            filipe: {"title":"Filipe Dantas Nutri","description":"Landing page para o nutricionista esportivo Filipe Dantas, com apresentação do Método RD, resultados de pacientes, depoimentos e perguntas frequentes. O site facilita o contato por WhatsApp, com mensagens direcionadas, e conta com layout responsivo e otimização para buscas."},
             viewProject: "Ver Projeto",
             viewDemo: "Ver Demo"
         },
@@ -178,7 +178,7 @@ const translations = {
         // Projects Section
         projects: {
             title: "My Projects",
-            filipe: {"title":"Filipe Dantas Nutri","description":"Website developed for nutritionist Filipe Dantas, presenting his work and helping patients get in touch."},
+            filipe: {"title":"Filipe Dantas Nutri","description":"Landing page for sports nutritionist Filipe Dantas, featuring the RD Method, patient results, testimonials and frequently asked questions. The site offers WhatsApp contact with tailored messages, a responsive layout and search engine optimization."},
             viewProject: "View Project",
             viewDemo: "View Demo"
         },

@@ -2764,3 +2764,28 @@ button:focus-visible {
     grid-template-columns: minmax(0, 480px);
     justify-content: center;
 }
+
+/* Cartão do projeto: conteúdo compacto e adaptável a telas menores. */
+.project-grid .project-item {
+    height: auto;
+    min-width: 0;
+}
+.project-grid .project-content-area {
+    flex: none;
+    min-width: 0;
+}
+.project-grid .project-item p {
+    flex-grow: 0;
+    overflow-wrap: break-word;
+}
+.project-grid .project-techs {
+    margin-top: 0;
+}
+@media (max-width: 480px) {
+    .project-grid .project-links {
+        gap: 10px;
+    }
+    .project-grid .project-link {
+        flex: none;
+    }
+}
