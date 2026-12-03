@@ -2733,7 +2733,7 @@ button:focus-visible {
 /* Enquadra o retrato no cartão do projeto. */
 .project-thumb-site {
     object-fit: cover;
-    object-position: center 32%;
+    object-position: center 20%;
     background: #111;
 }
 
