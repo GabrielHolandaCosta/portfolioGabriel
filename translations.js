@@ -64,28 +64,6 @@ const translations = {
         projects: {
             title: "Meus Projetos",
             filipe: {"title":"Filipe Dantas Nutri","description":"Site desenvolvido para o nutricionista Filipe Dantas, apresentando seu trabalho e facilitando o contato com pacientes."},
-            adminflow: {
-                title: "AdminFlow Dashboard",
-                description: "Dashboard administrativo completo em React + TypeScript com sistema de autenticação, controle de acesso baseado em roles, CRUD completo para usuários e tarefas, internacionalização (pt-BR, en, es) e interface totalmente responsiva.",
-                features: [
-                    "Sistema completo de autenticação com persistência de sessão",
-                    "Controle de acesso baseado em roles (Admin/User)",
-                    "CRUD completo para usuários e tarefas com regras de negócio",
-                    "Internacionalização (pt-BR, en, es) com react-i18next",
-                    "Rotas protegidas e validações",
-                    "Interface totalmente responsiva"
-                ]
-            },
-            shopcart: {
-                title: "ShopCart",
-                description: "E-commerce completo com sistema funcional de carrinho de compras, gerenciamento de produtos e categorias, interface moderna e responsiva com experiência de usuário otimizada.",
-                features: [
-                    "Sistema funcional de carrinho de compras",
-                    "Gerenciamento de produtos e categorias",
-                    "Interface moderna e responsiva",
-                    "Experiência de usuário otimizada"
-                ]
-            },
             viewProject: "Ver Projeto",
             viewDemo: "Ver Demo"
         },
@@ -201,28 +179,6 @@ const translations = {
         projects: {
             title: "My Projects",
             filipe: {"title":"Filipe Dantas Nutri","description":"Website developed for nutritionist Filipe Dantas, presenting his work and helping patients get in touch."},
-            adminflow: {
-                title: "AdminFlow Dashboard",
-                description: "Complete administrative dashboard in React + TypeScript with authentication system, role-based access control, full CRUD for users and tasks, internationalization (pt-BR, en, es) and fully responsive interface.",
-                features: [
-                    "Complete authentication system with session persistence",
-                    "Role-based access control (Admin/User)",
-                    "Full CRUD for users and tasks with business rules",
-                    "Internationalization (pt-BR, en, es) with react-i18next",
-                    "Protected routes and validations",
-                    "Fully responsive interface"
-                ]
-            },
-            shopcart: {
-                title: "ShopCart",
-                description: "Complete E-commerce with functional shopping cart system, product and category management, modern and responsive interface with optimized user experience.",
-                features: [
-                    "Functional shopping cart system",
-                    "Product and category management",
-                    "Modern and responsive interface",
-                    "Optimized user experience"
-                ]
-            },
             viewProject: "View Project",
             viewDemo: "View Demo"
         },

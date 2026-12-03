@@ -2757,3 +2757,9 @@ button:focus-visible {
         font-size: clamp(2rem, 6vw, 3.5rem);
     }
 }
+
+/* Centraliza o projeto em destaque. */
+.project-grid {
+    grid-template-columns: minmax(0, 480px);
+    justify-content: center;
+}

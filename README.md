@@ -5,8 +5,6 @@ Portfólio pessoal com experiências profissionais, projetos, habilidades, curso
 ## Projetos em destaque
 
 - [Filipe Dantas Nutri](https://filipedantasnutri.com.br/) — site para o nutricionista Filipe Dantas.
-- [AdminFlow Dashboard](https://adminflow-dashboard.vercel.app) — painel administrativo em React e TypeScript.
-- [ShopCart](https://shopcart-bice.vercel.app) — projeto de e-commerce com carrinho de compras.
 
 ## Tecnologias
 
