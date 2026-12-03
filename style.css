@@ -2729,3 +2729,9 @@ button:focus-visible {
         box-shadow: none;
     }
 }
+
+/* Prévia completa do site dentro do cartão de projeto. */
+.project-thumb-site {
+    object-fit: contain;
+    background: #111;
+}
