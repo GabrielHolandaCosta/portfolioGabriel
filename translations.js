@@ -59,24 +59,6 @@ const translations = {
                     "Criação de landing pages em HTML, CSS, JS e Bootstrap para clientes, focadas em conversão e responsividade."
                 ]
             },
-            desktop: {
-                title: "Aplicação Desktop",
-                period: "Projeto Pessoal",
-                location: "Maceió, AL",
-                description: "Desenvolvimento de aplicação desktop com interface gráfica.",
-                responsibilities: [
-                    "Aplicação desktop com interface Tkinter em Python."
-                ]
-            },
-            sql: {
-                title: "Scripts SQL para Otimização",
-                period: "Projeto Pessoal",
-                location: "Maceió, AL",
-                description: "Desenvolvimento de scripts SQL para otimização de consultas.",
-                responsibilities: [
-                    "Desenvolvimento de queries e scripts em SQL (Oracle e MySQL) para manipulação e otimização de consultas de dados."
-                ]
-            }
         },
         // Projects Section
         projects: {
@@ -214,24 +196,6 @@ const translations = {
                     "Creation of landing pages in HTML, CSS, JS, and Bootstrap for clients, focused on conversion and responsiveness."
                 ]
             },
-            desktop: {
-                title: "Desktop Application",
-                period: "Personal Project",
-                location: "Maceió, AL",
-                description: "Development of desktop application with graphical interface.",
-                responsibilities: [
-                    "Desktop application with Tkinter interface in Python."
-                ]
-            },
-            sql: {
-                title: "SQL Scripts for Optimization",
-                period: "Personal Project",
-                location: "Maceió, AL",
-                description: "Development of SQL scripts for query optimization.",
-                responsibilities: [
-                    "Development of queries and scripts in SQL (Oracle and MySQL) for data manipulation and query optimization."
-                ]
-            }
         },
         // Projects Section
         projects: {
